@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kids Learning Fun</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  font-family: Comic Sans MS, cursive;
+  background: linear-gradient(to bottom, #a8e6ff, #ffffff);
+  text-align: center;
+  margin: 0;
+}
+
+header {
+  background: #ffcc00;
+  padding: 20px;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.section {
+  padding: 30px;
+}
+
+button {
+  font-size: 24px;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #ff6b6b;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff3b3b;
+}
+
+.game-box {
+  margin-top: 20px;
+  font-size: 40px;
+}
+
+footer {
+  background: #333;
+  color: white;
+  padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>🌈 Kids Learning Fun 🎮</header>
+
+<div class="section">
+<h2>🔤 Alphabet Game</h2>
+<button onclick="showLetter()">Show Letter</button>
+<div id="letter" class="game-box"></div>
+</div>
+
+<div class="section">
+<h2>🔢 Number Game</h2>
+<button onclick="showNumber()">Show Number</button>
+<div id="number" class="game-box"></div>
+</div>
+
+<div class="section">
+<h2>🎨 Color Game</h2>
+<button onclick="showColor()">Change Color</button>
+<div id="colorBox" class="game-box">🎨</div>
+</div>
+
+<div class="section">
+<h2>🧠 Memory Game</h2>
+<button onclick="memoryGame()">Find the Star</button>
+<div id="memory" class="game-box"></div>
+</div>
+
+<footer>Made with ❤️ for Kids</footer>
+
+<script>
+function showLetter() {
+  const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+  const random = letters[Math.floor(Math.random() * letters.length)];
+  document.getElementById("letter").innerHTML = random;
+}
+
+function showNumber() {
+  const num = Math.floor(Math.random() * 10) + 1;
+  document.getElementById("number").innerHTML = num;
+}
+
+function showColor() {
+  const colors = ["red","blue","green","yellow","pink","orange","purple"];
+  const random = colors[Math.floor(Math.random() * colors.length)];
+  document.getElementById("colorBox").style.color = random;
+}
+
+function memoryGame() {
+  const items = ["⭐","❌","❌","❌","❌"];
+  const random = items[Math.floor(Math.random() * items.length)];
+  document.getElementById("memory").innerHTML = random;
+}
+</script>
+
+</body>
+</html>
